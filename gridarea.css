@@ -1,0 +1,63 @@
+.container>* {
+    border: 2px solid purple;
+    background-color: rgba(128, 0, 128, 0.185);
+    padding: 40px;
+}
+header {
+    grid-area: header;
+}
+
+main {
+    grid-area: main;
+}
+
+nav {
+    grid-area: navbar;
+}
+
+#sidebar {
+    grid-area: side;
+}
+
+#advertisement {
+    grid-area: add;
+}
+
+footer {
+    grid-area: footer;
+}
+
+.container {
+    display: grid;
+    gap: 20px;
+    grid-template-areas: 
+    "header header header header header header"
+    "navbar main   main   main   main   side"
+    "navbar main   main   main   main   add"
+    "footer footer footer footer footer footer";
+}
+
+
+@media screen and (max-width: 576px) {
+    .container{
+        grid-template-areas: 
+        "header"
+        "navbar"
+        "main"
+        "side"
+        "add"
+        "footer";
+    }
+}
+
+
+ @media screen and (min-width: 577px) and  (max-width: 992px) {
+    .container{
+        grid-template-areas: 
+        "header header header"
+        "navbar navbar navbar"
+        "side   main   main"
+        "add    footer footer";
+    }
+    
+} 
